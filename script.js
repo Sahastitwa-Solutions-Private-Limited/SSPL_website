@@ -89,17 +89,20 @@ document.querySelectorAll('[data-contact-form]').forEach((form) => {
       form.reset();
       if (contactMode === 'WhatsApp') openWhatsApp(data, context);
     } catch (error) {
-      setStatus(form, 'We could not store the enquiry from this preview. Use Open in WhatsApp to send it directly, or try again after the site is published.');
+      setStatus(form, 'We could not store the enquiry from this preview. Email operations@sahastitwa.in, or try again after the site is published.');
     } finally {
       submitButton.disabled = false;
     }
   });
 
-  form.querySelector('[data-whatsapp]').addEventListener('click', () => {
-    if (!form.checkValidity()) {
-      form.reportValidity();
-      return;
-    }
-    openWhatsApp(new FormData(form), form.dataset.contactForm || 'Website enquiry');
-  });
+  const whatsappButton = form.querySelector('[data-whatsapp]');
+  if (whatsappButton) {
+    whatsappButton.addEventListener('click', () => {
+      if (!form.checkValidity()) {
+        form.reportValidity();
+        return;
+      }
+      openWhatsApp(new FormData(form), form.dataset.contactForm || 'Website enquiry');
+    });
+  }
 });

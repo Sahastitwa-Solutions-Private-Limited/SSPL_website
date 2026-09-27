@@ -1,10 +1,15 @@
 # Sahastitwa Solutions
 
-Sahastitwa Solutions Private Limited is a product company in India. It is developing hardware that improves the efficiency of renewable energy systems.
+Sahastitwa Solutions Private Limited is an Indian deep-tech company in Pune, Maharashtra, developing indigenous technology for sustainable energy systems.
 
-Alongside that product, it provides custom hardware for indigenous development, design, and manufacturing in India. That custom work can include power electronics, embedded systems, robotics, and industrial automation.
+Product R&D brings together power electronics, electronics, embedded systems and robotics to turn engineering research into practical technology. The current technology platform is in the R&D stage.
 
-The product’s internal design is not published yet. Custom engagements can stay confidential.
+Sahastitwa (सहअस्तित्व) means coexistence. The company believes technology should help people, industry and nature progress together.
 
-- Home and product: https://sahastitwa.in/
-- Custom hardware: https://sahastitwa.in/custom-solutions.html
+A separate page covers engineering for other organisations: custom electronics, firmware, control systems, and integrated engineering across power electronics, embedded systems, robotics, industrial automation, and sensors and instrumentation.
+
+Email: operations@sahastitwa.in
+There is no public phone number.
+
+- Company and R&D: https://sahastitwa.in/
+- Custom engineering: https://sahastitwa.in/custom-solutions.html
