@@ -51,7 +51,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
 }
 .site-header.scrolled { height: 72px; background: rgba(3,17,38,.9); backdrop-filter: blur(18px); box-shadow: 0 1px rgba(255,255,255,.1); }
 .brand { display: inline-flex; align-items: center; gap: 12px; text-decoration: none; text-transform: uppercase; letter-spacing: .08em; }
-.brand img { width: 46px; height: 46px; object-fit: cover; object-position: 50% 22%; border-radius: 50%; background: white; }
+.brand img { width: 46px; height: 46px; object-fit: cover; object-position: 50% 37%; border-radius: 50%; background: white; }
 .brand span { display: flex; flex-direction: column; line-height: 1.05; }
 .brand strong { font-family: "Space Grotesk", sans-serif; font-size: 16px; letter-spacing: .16em; }
 .brand small { margin-top: 5px; font-size: 8px; letter-spacing: .28em; opacity: .75; }
@@ -206,8 +206,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .about-mark { position: relative; display: flex; align-items: center; justify-content: center; min-height: 520px; border-radius: var(--radius); overflow: hidden; background: radial-gradient(circle, #e8f4fb 0, #f4f8fb 58%, #e5edf2 100%); }
 .about-mark::before, .about-mark::after { content: ""; position: absolute; width: 340px; height: 340px; border: 1px solid rgba(8,123,193,.17); border-radius: 50%; }
 .about-mark::after { width: 440px; height: 440px; border-color: rgba(69,173,43,.14); }
-.about-mark picture { position: relative; z-index: 2; display: block; width: min(78%, 420px); flex: 0 0 auto; }
-.about-mark img { display: block; width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: contain; }
+.about-mark img { position: relative; z-index: 2; display: block; width: min(78%, 420px); height: auto; aspect-ratio: 1 / 1; object-fit: contain; flex: 0 0 auto; }
 .about-copy h2 { margin-bottom: 28px; }
 .about-copy > p:not(.eyebrow) { color: var(--slate); font-size: 16px; }
 .founders { margin-top: 35px; padding-top: 24px; border-top: 1px solid var(--line); }
